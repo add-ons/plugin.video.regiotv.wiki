@@ -15,5 +15,3 @@ Available channels:
 - [TVL](https://tvl.be/) *(Limburg)*
 - [TV Oost](https://tvoost.be/) *(Oost-Vlaanderen)*
 - [WTV](https://www.wtv.be/) *(West-Vlaanderen)*
-
-> Note: The add-on is not endorsed by any television station, and is provided 'as is' without any warranty of any kind.
